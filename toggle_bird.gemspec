@@ -9,7 +9,8 @@ Gem::Specification.new do |spec|
   spec.email = ["naofumi@mac.com"]
 
   spec.summary = "A simple but flexible Feature Toggle/Flag manager with usage examples"
-  spec.description = "ToggleBird is a Feature Toggle/Flag manager in 50 lines of code and has examples of how to use it in your Rails application."
+  spec.description = "ToggleBird is a Feature Toggle/Flag manager in 50 lines of code " \
+                     "with examples of using it in Rails applications."
   spec.homepage = "https://github.com/naofumi/toggle_bird"
   spec.license = "MIT"
   spec.required_ruby_version = ">= 2.6.0"
